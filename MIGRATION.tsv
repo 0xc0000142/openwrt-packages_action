@@ -320,6 +320,7 @@ kenzok8__small-package	./iptvhelper	iptvhelper	duplicate	selected riverscn__open
 kenzok8__small-package	./istoreenhance	istoreenhance	imported	not-build-tested
 kenzok8__small-package	./jpcre2	jpcre2	imported	not-build-tested
 kenzok8__small-package	./kai-agent	kai-agent	imported	not-build-tested
+kenzok8__small-package	./kai-runtime-tools	kai-runtime-tools	imported	not-build-tested
 kenzok8__small-package	./kai	kai	imported	not-build-tested
 kenzok8__small-package	./kai_session	kai_session	imported	not-build-tested
 kenzok8__small-package	./kaiplus	kaiplus	imported	not-build-tested

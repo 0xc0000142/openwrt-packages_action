@@ -263,6 +263,7 @@ honk	kenzok8__small-package	./honk	not-build-tested
 istoreenhance	kenzok8__small-package	./istoreenhance	not-build-tested
 jpcre2	kenzok8__small-package	./jpcre2	not-build-tested
 kai-agent	kenzok8__small-package	./kai-agent	not-build-tested
+kai-runtime-tools	kenzok8__small-package	./kai-runtime-tools	not-build-tested
 kai	kenzok8__small-package	./kai	not-build-tested
 kai_session	kenzok8__small-package	./kai_session	not-build-tested
 kaiplus	kenzok8__small-package	./kaiplus	not-build-tested
