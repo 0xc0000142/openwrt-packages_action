@@ -1,7 +1,7 @@
 source	url	ref	commit
 legacy-18.06-2021	https://github.com/0xc0000142/openwrt-packages_action.git	c1cd1daaee398559574a102c075698122755aac4	c1cd1daaee398559574a102c075698122755aac4
 jerrykuku__luci-theme-argon--18.06	https://github.com/jerrykuku/luci-theme-argon.git	18.06	d6dd165802938d455e4967aefd8a95e47773b5d7
-kenzok8__openwrt-packages--master	https://github.com/kenzok8/openwrt-packages.git	master	3d78fc9ea8df53f7a94a2e120308fe1897c77846
+kenzok8__openwrt-packages--master	https://github.com/kenzok8/openwrt-packages.git	master	0784632c4e349a50f1ca1da8cc41a120f49fffc8
 immortalwrt__luci--openwrt-18.06	https://github.com/immortalwrt/luci.git	openwrt-18.06	6d4e76757f4b6eb3ee4da74a97a8edecef3c481e
 garypang13__luci-theme-edge--18.06	https://github.com/garypang13/luci-theme-edge.git	18.06	09cb90b55a1ae57ddfe4a53c35e5fde26d9becb1
 rosywrt__luci-theme-rosy--openwrt-18.06	https://github.com/rosywrt/luci-theme-rosy.git	openwrt-18.06	58dafa99df869ad9c75ffdb7a0f155594dbec766
@@ -32,7 +32,7 @@ obsy__packages--master	https://github.com/obsy/packages.git	master	1f3b686be467d
 Huangjoe123__luci-app-eqos--master	https://github.com/Huangjoe123/luci-app-eqos.git	master	85f9b3765a50dd2ad2fea8dc757df89402ebe011
 noiver__luci-app-jd-dailybonus--master	https://github.com/noiver/luci-app-jd-dailybonus.git	master	e299c637cfe85a809d93b46f51c8cdea49498899
 fw876__helloworld--master	https://github.com/fw876/helloworld.git	master	2abdc9aa9e19607774dc9789709212b70b8607c6
-destan19__OpenAppFilter--master	https://github.com/destan19/OpenAppFilter.git	master	0814b87f57181ef238b9a21604c999e98de73cf2
+destan19__OpenAppFilter--master	https://github.com/destan19/OpenAppFilter.git	master	282ea051b10a4c0ffc67037d631793b655c50b9d
 SankySyS__luci-app-atinout--master	https://github.com/SankySyS/luci-app-atinout.git	master	847cd9890caa41ebdfe4cd1f9dcc49006c9615a2
 osnosn__3proxy-openwrt--main	https://github.com/osnosn/3proxy-openwrt.git	main	c12f42d266cabd413bec64a397c47d817adb5b1a
 4IceG__luci-app-modeminfo--master	https://github.com/4IceG/luci-app-modeminfo.git	master	cf80a0c876db67bbd0d19b54fa7f4b197d989fcd
