@@ -30,7 +30,7 @@ rufengsuixing__luci-app-usb3disable	https://github.com/rufengsuixing/luci-app-us
 alvazhang79__luci-app-advancedsetting	https://github.com/alvazhang79/luci-app-advancedsetting.git	main	b816cc54c365a7b94919cd1cbec9ce903f8bc5e2
 silime__luci-app-xunlei	https://github.com/silime/luci-app-xunlei.git	master	4c84186b52e84ec2b4cd22d40d1427d5f2d77e2d
 ysc3839__luci-proto-minieap	https://github.com/ysc3839/luci-proto-minieap.git	master	91d6eeb6406431df3868ed6aa0913275194f61d9
-zzsj0928__luci-app-pushbot	https://github.com/zzsj0928/luci-app-pushbot.git	master	3591659191b93870f777c8ea4aa296e41b5ad2ec
+zzsj0928__luci-app-pushbot	https://github.com/zzsj0928/luci-app-pushbot.git	master	f70fc3d9bc821b340673965a616a232e473a77ba
 shanglanxin__luci-app-homebridge	https://github.com/shanglanxin/luci-app-homebridge.git	master	91cc4028fed3080f7b6c6b1e3b1ef3feb75fd1df
 jerrykuku__luci-app-ttnode	https://github.com/jerrykuku/luci-app-ttnode.git	master	02d5faff3a69e6c2cae66275666a37bb1163571b
 sirpdboy__luci-app-autotimeset	https://github.com/sirpdboy/luci-app-autotimeset.git	main	babd67a496a592ad9bd625fbc08db804cff45ab9
@@ -62,7 +62,7 @@ liudf0716__luci-app-apfree-wifidog	https://github.com/liudf0716/luci-app-apfree-
 fonlan__luci-app-poddns	https://github.com/fonlan/luci-app-poddns.git	main	fef45c26df0e4f7b5da7d2a5411343d5033d8b56
 blueberry-pie-11__luci-app-natmap	https://github.com/blueberry-pie-11/luci-app-natmap.git	master	18c4c7c0ba039178c33d1ece8d68b13bc335af5a
 animegasan__luci-app-droidnet	https://github.com/animegasan/luci-app-droidnet.git	master	07f47192da567c99257c2eac30aaf2c40240faaa
-danchexiaoyang__luci-app-kodexplore	https://github.com/danchexiaoyang/luci-app-kodexplore.git	main	542059489c54982f56058cbebdae2554c12da23b
+danchexiaoyang__luci-app-kodexplore	https://github.com/danchexiaoyang/luci-app-kodexplore.git	main	d7c266d597cce1e13383f42e57a8bf1a96b69a14
 messense__aliyundrive-webdav	https://github.com/messense/aliyundrive-webdav.git	main	00caff62b55ae53327f1c8824b19b1c9532cc174
 frainzy1477__luci-app-clash	https://github.com/frainzy1477/luci-app-clash.git	test	f65ed1b77c21fce83611f1fd1f6457da4cef1e99
 rufengsuixing__luci-app-adguardhome	https://github.com/rufengsuixing/luci-app-adguardhome.git	master	37fdf502b99328b37c9ef4c4387f069f67253f85
@@ -78,7 +78,7 @@ sirpdboy__luci-app-advanced	https://github.com/sirpdboy/luci-app-advanced.git	ma
 sirpdboy__luci-app-netdata	https://github.com/sirpdboy/luci-app-netdata.git	main	f6bce58ba4870d4317e43b1ce39d438fca8d9b6e
 noiver__luci-app-jd-dailybonus	https://github.com/noiver/luci-app-jd-dailybonus.git	master	e299c637cfe85a809d93b46f51c8cdea49498899
 NateLol__luci-app-oled	https://github.com/NateLol/luci-app-oled.git	master	ad7132558b2b66a88d7c491d5fbaec532cc2e9e1
-destan19__OpenAppFilter	https://github.com/destan19/OpenAppFilter.git	master	0814b87f57181ef238b9a21604c999e98de73cf2
+destan19__OpenAppFilter	https://github.com/destan19/OpenAppFilter.git	master	282ea051b10a4c0ffc67037d631793b655c50b9d
 esirplayground__luci-app-poweroff	https://github.com/esirplayground/luci-app-poweroff.git	main	af21d4145f169bcbcf6fbfb30aeed5c927bf0fd3
 lvqier__luci-app-dnsmasq-ipset	https://github.com/lvqier/luci-app-dnsmasq-ipset.git	master	1408f804b3d212b236e4c3aa55afb98bfe0bc210
 walkingsky__luci-wifidog	https://github.com/walkingsky/luci-wifidog.git	master	3a2fdff5584ef8ecb143f0ad254f2972ec5f2f2d
