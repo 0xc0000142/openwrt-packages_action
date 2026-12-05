@@ -450,6 +450,9 @@ luci-app-unifi	kenzok8__small-package	./luci-app-unifi	not-build-tested
 luci-app-unishare	kenzok8__small-package	./luci-app-unishare	not-build-tested
 luci-app-uptimekuma	kenzok8__small-package	./luci-app-uptimekuma	not-build-tested
 luci-app-v2raya	kenzok8__small-package	./luci-app-v2raya	not-build-tested
+luci-app-vantage-aps	kenzok8__small-package	./luci-app-vantage-aps	not-build-tested
+luci-app-vantage-tailscale	kenzok8__small-package	./luci-app-vantage-tailscale	not-build-tested
+luci-app-vantage-traffic	kenzok8__small-package	./luci-app-vantage-traffic	not-build-tested
 luci-app-vantage	kenzok8__small-package	./luci-app-vantage	not-build-tested
 luci-app-vaultwarden	kenzok8__small-package	./luci-app-vaultwarden	not-build-tested
 luci-app-verysync	kenzok8__small-package	./luci-app-verysync	not-build-tested

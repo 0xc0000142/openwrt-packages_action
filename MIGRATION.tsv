@@ -586,6 +586,9 @@ kenzok8__small-package	./luci-app-uptimekuma	luci-app-uptimekuma	imported	not-bu
 kenzok8__small-package	./luci-app-usb-printer	luci-app-usb-printer	duplicate	recipe luci-app-usb-printer selected siwind__luci-app-usb_printer/.
 kenzok8__small-package	./luci-app-usb3disable	luci-app-usb3disable	duplicate	selected rufengsuixing__luci-app-usb3disable/.
 kenzok8__small-package	./luci-app-v2raya	luci-app-v2raya	imported	not-build-tested
+kenzok8__small-package	./luci-app-vantage-aps	luci-app-vantage-aps	imported	not-build-tested
+kenzok8__small-package	./luci-app-vantage-tailscale	luci-app-vantage-tailscale	imported	not-build-tested
+kenzok8__small-package	./luci-app-vantage-traffic	luci-app-vantage-traffic	imported	not-build-tested
 kenzok8__small-package	./luci-app-vantage	luci-app-vantage	imported	not-build-tested
 kenzok8__small-package	./luci-app-vaultwarden	luci-app-vaultwarden	imported	not-build-tested
 kenzok8__small-package	./luci-app-verysync	luci-app-verysync	imported	not-build-tested
