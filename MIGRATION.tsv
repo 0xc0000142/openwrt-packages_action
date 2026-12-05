@@ -475,6 +475,7 @@ kenzok8__small-package	./luci-app-lucky	luci-app-lucky	imported	not-build-tested
 kenzok8__small-package	./luci-app-mac	luci-app-mac	imported	not-build-tested
 kenzok8__small-package	./luci-app-macvlan	luci-app-macvlan	imported	not-build-tested
 kenzok8__small-package	./luci-app-mail	luci-app-mail	imported	not-build-tested
+kenzok8__small-package	./luci-app-maofan	luci-app-maofan	imported	not-build-tested
 kenzok8__small-package	./luci-app-memos	luci-app-memos	imported	not-build-tested
 kenzok8__small-package	./luci-app-mentohust	luci-app-mentohust	duplicate	selected BoringCat__luci-app-mentohust/.
 kenzok8__small-package	./luci-app-mfun	luci-app-mfun	imported	not-build-tested
@@ -637,12 +638,15 @@ kenzok8__small-package	./luci-theme-ifit	luci-theme-ifit	imported	not-build-test
 kenzok8__small-package	./luci-theme-inas	luci-theme-inas	imported	not-build-tested
 kenzok8__small-package	./luci-theme-istorenas	luci-theme-istorenas	imported	not-build-tested
 kenzok8__small-package	./luci-theme-liquid	luci-theme-liquid	imported	not-build-tested
+kenzok8__small-package	./luci-theme-maofan	luci-theme-maofan	imported	not-build-tested
 kenzok8__small-package	./luci-theme-material3	luci-theme-material3	imported	not-build-tested
 kenzok8__small-package	./luci-theme-opentopd	luci-theme-opentopd	duplicate	selected sirpdboy__luci-theme-opentopd/.
 kenzok8__small-package	./luci-theme-tomato	luci-theme-tomato	imported	not-build-tested
 kenzok8__small-package	./luci-theme-vantage	luci-theme-vantage	imported	not-build-tested
 kenzok8__small-package	./luci-themedog	luci-themedog	imported	not-build-tested
 kenzok8__small-package	./lucky	lucky	imported	not-build-tested
+kenzok8__small-package	./maofan-data	maofan-data	imported	not-build-tested
+kenzok8__small-package	./maofan-stun	maofan-stun	imported	not-build-tested
 kenzok8__small-package	./mentohust/luci-app-mentohust	luci-app-mentohust	duplicate	selected BoringCat__luci-app-mentohust/.
 kenzok8__small-package	./mentohust/mentohust	mentohust	duplicate	recipe mentohust selected KyleRicardo__MentoHUST-OpenWrt-ipk/.
 kenzok8__small-package	./mhz	mhz	imported	not-build-tested

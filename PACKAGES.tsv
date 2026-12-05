@@ -375,6 +375,7 @@ luci-app-lucky	kenzok8__small-package	./luci-app-lucky	not-build-tested
 luci-app-mac	kenzok8__small-package	./luci-app-mac	not-build-tested
 luci-app-macvlan	kenzok8__small-package	./luci-app-macvlan	not-build-tested
 luci-app-mail	kenzok8__small-package	./luci-app-mail	not-build-tested
+luci-app-maofan	kenzok8__small-package	./luci-app-maofan	not-build-tested
 luci-app-memos	kenzok8__small-package	./luci-app-memos	not-build-tested
 luci-app-mfun	kenzok8__small-package	./luci-app-mfun	not-build-tested
 luci-app-mise	kenzok8__small-package	./luci-app-mise	not-build-tested
@@ -489,11 +490,14 @@ luci-theme-ifit	kenzok8__small-package	./luci-theme-ifit	not-build-tested
 luci-theme-inas	kenzok8__small-package	./luci-theme-inas	not-build-tested
 luci-theme-istorenas	kenzok8__small-package	./luci-theme-istorenas	not-build-tested
 luci-theme-liquid	kenzok8__small-package	./luci-theme-liquid	not-build-tested
+luci-theme-maofan	kenzok8__small-package	./luci-theme-maofan	not-build-tested
 luci-theme-material3	kenzok8__small-package	./luci-theme-material3	not-build-tested
 luci-theme-tomato	kenzok8__small-package	./luci-theme-tomato	not-build-tested
 luci-theme-vantage	kenzok8__small-package	./luci-theme-vantage	not-build-tested
 luci-themedog	kenzok8__small-package	./luci-themedog	not-build-tested
 lucky	kenzok8__small-package	./lucky	not-build-tested
+maofan-data	kenzok8__small-package	./maofan-data	not-build-tested
+maofan-stun	kenzok8__small-package	./maofan-stun	not-build-tested
 mhz	kenzok8__small-package	./mhz	not-build-tested
 mihomo	kenzok8__small-package	./mihomo	not-build-tested
 mise-runtime	kenzok8__small-package	./mise-runtime	not-build-tested
