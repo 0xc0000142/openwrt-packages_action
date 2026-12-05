@@ -30,7 +30,7 @@ rufengsuixing__luci-app-usb3disable	https://github.com/rufengsuixing/luci-app-us
 alvazhang79__luci-app-advancedsetting	https://github.com/alvazhang79/luci-app-advancedsetting.git	main	b816cc54c365a7b94919cd1cbec9ce903f8bc5e2
 silime__luci-app-xunlei	https://github.com/silime/luci-app-xunlei.git	master	4c84186b52e84ec2b4cd22d40d1427d5f2d77e2d
 ysc3839__luci-proto-minieap	https://github.com/ysc3839/luci-proto-minieap.git	master	91d6eeb6406431df3868ed6aa0913275194f61d9
-zzsj0928__luci-app-pushbot	https://github.com/zzsj0928/luci-app-pushbot.git	master	f70fc3d9bc821b340673965a616a232e473a77ba
+zzsj0928__luci-app-pushbot	https://github.com/zzsj0928/luci-app-pushbot.git	master	8cb0fd788e5af1d7eb0e21246e063c4e9c4cfc33
 shanglanxin__luci-app-homebridge	https://github.com/shanglanxin/luci-app-homebridge.git	master	91cc4028fed3080f7b6c6b1e3b1ef3feb75fd1df
 jerrykuku__luci-app-ttnode	https://github.com/jerrykuku/luci-app-ttnode.git	master	02d5faff3a69e6c2cae66275666a37bb1163571b
 sirpdboy__luci-app-autotimeset	https://github.com/sirpdboy/luci-app-autotimeset.git	main	babd67a496a592ad9bd625fbc08db804cff45ab9
