@@ -1,5 +1,5 @@
 source	url	ref	commit
-kenzok8__small-package	https://github.com/kenzok8/small-package.git	main	aa15acd044e1df8f1a88dbb2ffa6eb6226f56e8d
+kenzok8__small-package	https://github.com/kenzok8/small-package.git	main	0442243ce674cbcc4c5f9b29a9fd2f72e3763978
 fw876__helloworld	https://github.com/fw876/helloworld.git	dev	b719f6272b8980be760da46b7cc324b892863f7b
 immortalwrt__packages-25.12	https://github.com/immortalwrt/packages.git	openwrt-25.12	3f37537ae8f410bd300852330a0e540d71c70a95
 openwrt__packages	https://github.com/openwrt/packages.git	openwrt-25.12	c0b9fa485736fcf9786ddf41a27ff484708024ce
