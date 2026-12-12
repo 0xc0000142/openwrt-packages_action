@@ -103,7 +103,7 @@ gSpotx2f__luci-app-internet-detector	https://github.com/gSpotx2f/luci-app-intern
 animegasan__luci-app-ipinfo	https://github.com/animegasan/luci-app-ipinfo.git	master	fb9948abe3bfe658c8c47d759b3b8ae87bb1d5d1
 muink__luci-app-natter	https://github.com/muink/luci-app-natter.git	master	3b111940a5379f52cf50523904916335223f2542
 muink__luci-app-netdata	https://github.com/muink/luci-app-netdata.git	master	a9e59b29be73063bca3578ce0542fdc0086b946a
-muink__luci-app-netspeedtest	https://github.com/muink/luci-app-netspeedtest.git	master	f8a037bf393a7b702b63bb30bbd240b3e88659fb
+muink__luci-app-netspeedtest	https://github.com/muink/luci-app-netspeedtest.git	master	a78c230b6a06a66378ac628b0f5852515f4677ec
 muink__luci-app-packagesync	https://github.com/muink/luci-app-packagesync.git	master	b139d08f2622382454b57c1c1f4f4e000d6fe71c
 muink__luci-app-pcap-dnsproxy	https://github.com/muink/luci-app-pcap-dnsproxy.git	master	c0b38889145c7c9009962f1ac9bc961fad2651ad
 sbwml__luci-app-qbittorrent	https://github.com/sbwml/luci-app-qbittorrent.git	4.4.5	f0084f5b19ceb7a716d73fe5b8e5b0050f6c4ddd
