@@ -8,6 +8,7 @@ const testurls = [
 	['https://openspeedtest.com/speedtest', _('OpenSpeedTest')],
 	//['https://unidata.speedtestcustom.com', _('UNiDATA SpeedTest')], // not have SameSite=None
 	//['https://speed.cloudflare.com', _('Cloudflare SpeedTest')], //X-Frame-Options: DENY
+	['https://plugin.speedtest.cn', _('speedtest.cn')],
 	['https://static.hdslb.com', _('Bilibili hdslb')],
 	['https://fast.com', _('Netflix Fast')],
 	['https://test.ustc.edu.cn', _('USTC EDU SpeedTest')],
