@@ -298,6 +298,7 @@ luci-app-autoshell	kenzok8__small-package	./luci-app-autoshell	not-build-tested
 luci-app-autoupdate	kenzok8__small-package	./luci-app-autoupdate	not-build-tested
 luci-app-baidudrive	kenzok8__small-package	./luci-app-baidudrive	not-build-tested
 luci-app-bandwidthd	kenzok8__small-package	./luci-app-bandwidthd	not-build-tested
+luci-app-casx	kenzok8__small-package	./luci-app-casx	not-build-tested
 luci-app-chatgpt-web	kenzok8__small-package	./luci-app-chatgpt-web	not-build-tested
 luci-app-chinesesubfinder	kenzok8__small-package	./luci-app-chinesesubfinder	not-build-tested
 luci-app-chongyoung	kenzok8__small-package	./luci-app-chongyoung	not-build-tested
@@ -311,6 +312,7 @@ luci-app-codex	kenzok8__small-package	./luci-app-codex	not-build-tested
 luci-app-control-timewol	kenzok8__small-package	./luci-app-control-timewol	not-build-tested
 luci-app-control-webrestriction	kenzok8__small-package	./luci-app-control-webrestriction	not-build-tested
 luci-app-control-weburl	kenzok8__small-package	./luci-app-control-weburl	not-build-tested
+luci-app-crossdesk	kenzok8__small-package	./luci-app-crossdesk	not-build-tested
 luci-app-dae	kenzok8__small-package	./luci-app-dae	not-build-tested
 luci-app-daed-next	kenzok8__small-package	./luci-app-daed-next	not-build-tested
 luci-app-daed	kenzok8__small-package	./luci-app-daed	not-build-tested
@@ -339,7 +341,6 @@ luci-app-filebrowser-go	kenzok8__small-package	./luci-app-filebrowser-go	not-bui
 luci-app-filebrowser	kenzok8__small-package	./luci-app-filebrowser	not-build-tested
 luci-app-floatip	kenzok8__small-package	./luci-app-floatip	not-build-tested
 luci-app-fullconenat	kenzok8__small-package	./luci-app-fullconenat	not-build-tested
-luci-app-gecoosac	kenzok8__small-package	./luci-app-gecoosac	not-build-tested
 luci-app-ghttpd	kenzok8__small-package	./luci-app-ghttpd	not-build-tested
 luci-app-go-aliyundrive-webdav	kenzok8__small-package	./luci-app-go-aliyundrive-webdav	not-build-tested
 luci-app-gogs	kenzok8__small-package	./luci-app-gogs	not-build-tested
@@ -413,6 +414,7 @@ luci-app-pppoe-relay	kenzok8__small-package	./luci-app-pppoe-relay	not-build-tes
 luci-app-pppoe-server	kenzok8__small-package	./luci-app-pppoe-server	not-build-tested
 luci-app-pptp-server	kenzok8__small-package	./luci-app-pptp-server	not-build-tested
 luci-app-pve	kenzok8__small-package	./luci-app-pve	not-build-tested
+luci-app-quarkopen	kenzok8__small-package	./luci-app-quarkopen	not-build-tested
 luci-app-quickfile	kenzok8__small-package	./luci-app-quickfile/luci-app-quickfile	not-build-tested
 quickfile	kenzok8__small-package	./luci-app-quickfile/quickfile	not-build-tested
 luci-app-quickstart	kenzok8__small-package	./luci-app-quickstart	not-build-tested
@@ -420,6 +422,7 @@ luci-app-routelink	kenzok8__small-package	./luci-app-routelink	not-build-tested
 luci-app-routerdog	kenzok8__small-package	./luci-app-routerdog	not-build-tested
 luci-app-rtbwmon	kenzok8__small-package	./luci-app-rtbwmon	not-build-tested
 luci-app-runmynas	kenzok8__small-package	./luci-app-runmynas	not-build-tested
+luci-app-runtime-installer	kenzok8__small-package	./luci-app-runtime-installer	not-build-tested
 luci-app-shadowrt	kenzok8__small-package	./luci-app-shadowrt	not-build-tested
 luci-app-shanligong	kenzok8__small-package	./luci-app-shanligong	not-build-tested
 luci-app-shortcutmenu	kenzok8__small-package	./luci-app-shortcutmenu	not-build-tested
@@ -434,6 +437,7 @@ luci-app-subconverter	kenzok8__small-package	./luci-app-subconverter	not-build-t
 luci-app-sunpanel	kenzok8__small-package	./luci-app-sunpanel	not-build-tested
 luci-app-supervisord	kenzok8__small-package	./luci-app-supervisord	not-build-tested
 luci-app-suselogin	kenzok8__small-package	./luci-app-suselogin	not-build-tested
+luci-app-sweetreader	kenzok8__small-package	./luci-app-sweetreader	not-build-tested
 luci-app-syncdial	kenzok8__small-package	./luci-app-syncdial	not-build-tested
 luci-app-syncthing	kenzok8__small-package	./luci-app-syncthing	not-build-tested
 luci-app-systools	kenzok8__small-package	./luci-app-systools	not-build-tested
@@ -624,6 +628,7 @@ linkmount	legacy-21.02	./linkmount	legacy-fallback-needs-porting-review
 luci-app-bmtedge	legacy-21.02	./luci-app-bmtedge	legacy-fallback-needs-porting-review
 luci-app-bypass	legacy-21.02	./luci-app-bypass	legacy-fallback-needs-porting-review
 luci-app-fancontrol	legacy-21.02	./luci-app-fancontrol	legacy-fallback-needs-porting-review
+luci-app-gecoosac	legacy-21.02	./luci-app-gecoosac	legacy-fallback-needs-porting-review
 modemband	legacy-21.02	./luci-app-modemband/modemband	legacy-fallback-needs-porting-review
 luci-app-nft-timecontrol	legacy-21.02	./luci-app-nft-timecontrol	legacy-fallback-needs-porting-review
 luci-app-parentcontrol	legacy-21.02	./luci-app-parentcontrol	legacy-fallback-needs-porting-review

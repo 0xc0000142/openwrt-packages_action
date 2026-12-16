@@ -369,6 +369,7 @@ kenzok8__small-package	./luci-app-baidudrive	luci-app-baidudrive	imported	not-bu
 kenzok8__small-package	./luci-app-baidupcs-web	luci-app-baidupcs-web	duplicate	selected kiddin9__luci-app-baidupcs-web/.
 kenzok8__small-package	./luci-app-bandwidthd	luci-app-bandwidthd	imported	not-build-tested
 kenzok8__small-package	./luci-app-beardropper	luci-app-beardropper	duplicate	selected NateLol__luci-app-beardropper/.
+kenzok8__small-package	./luci-app-casx	luci-app-casx	imported	not-build-tested
 kenzok8__small-package	./luci-app-chatgpt-web	luci-app-chatgpt-web	imported	not-build-tested
 kenzok8__small-package	./luci-app-chinesesubfinder	luci-app-chinesesubfinder	imported	not-build-tested
 kenzok8__small-package	./luci-app-chongyoung	luci-app-chongyoung	imported	not-build-tested
@@ -384,6 +385,7 @@ kenzok8__small-package	./luci-app-codex	luci-app-codex	imported	not-build-tested
 kenzok8__small-package	./luci-app-control-timewol	luci-app-control-timewol	imported	not-build-tested
 kenzok8__small-package	./luci-app-control-webrestriction	luci-app-control-webrestriction	imported	not-build-tested
 kenzok8__small-package	./luci-app-control-weburl	luci-app-control-weburl	imported	not-build-tested
+kenzok8__small-package	./luci-app-crossdesk	luci-app-crossdesk	imported	not-build-tested
 kenzok8__small-package	./luci-app-cupsd	luci-app-cupsd	duplicate	selected gdck__luci-app-cupsd/./luci-app-cupsd
 kenzok8__small-package	./luci-app-dae	luci-app-dae	adapted	OpenWrt 25.12 recipe/include/dependency fixes
 kenzok8__small-package	./luci-app-dae	luci-app-dae	imported	not-build-tested
@@ -427,7 +429,6 @@ kenzok8__small-package	./luci-app-filebrowser-go	luci-app-filebrowser-go	importe
 kenzok8__small-package	./luci-app-filebrowser	luci-app-filebrowser	imported	not-build-tested
 kenzok8__small-package	./luci-app-floatip	luci-app-floatip	imported	not-build-tested
 kenzok8__small-package	./luci-app-fullconenat	luci-app-fullconenat	imported	not-build-tested
-kenzok8__small-package	./luci-app-gecoosac	luci-app-gecoosac	imported	not-build-tested
 kenzok8__small-package	./luci-app-ghttpd	luci-app-ghttpd	imported	not-build-tested
 kenzok8__small-package	./luci-app-go-aliyundrive-webdav	luci-app-go-aliyundrive-webdav	imported	not-build-tested
 kenzok8__small-package	./luci-app-godproxy	luci-app-godproxy	duplicate	selected project-lede__luci-app-godproxy/.
@@ -534,6 +535,7 @@ kenzok8__small-package	./luci-app-pptp-server	luci-app-pptp-server	imported	not-
 kenzok8__small-package	./luci-app-pushbot	luci-app-pushbot	duplicate	selected zzsj0928__luci-app-pushbot/.
 kenzok8__small-package	./luci-app-pve	luci-app-pve	imported	not-build-tested
 kenzok8__small-package	./luci-app-qbittorrent	luci-app-qbittorrent	duplicate	selected sbwml__luci-app-qbittorrent/./luci-app-qbittorrent
+kenzok8__small-package	./luci-app-quarkopen	luci-app-quarkopen	imported	not-build-tested
 kenzok8__small-package	./luci-app-quickfile/luci-app-quickfile	luci-app-quickfile	imported	not-build-tested
 kenzok8__small-package	./luci-app-quickfile/quickfile	quickfile	imported	not-build-tested
 kenzok8__small-package	./luci-app-quickstart	luci-app-quickstart	imported	not-build-tested
@@ -542,6 +544,7 @@ kenzok8__small-package	./luci-app-routelink	luci-app-routelink	imported	not-buil
 kenzok8__small-package	./luci-app-routerdog	luci-app-routerdog	imported	not-build-tested
 kenzok8__small-package	./luci-app-rtbwmon	luci-app-rtbwmon	imported	not-build-tested
 kenzok8__small-package	./luci-app-runmynas	luci-app-runmynas	imported	not-build-tested
+kenzok8__small-package	./luci-app-runtime-installer	luci-app-runtime-installer	imported	not-build-tested
 kenzok8__small-package	./luci-app-shadowrt	luci-app-shadowrt	imported	not-build-tested
 kenzok8__small-package	./luci-app-shanligong	luci-app-shanligong	imported	not-build-tested
 kenzok8__small-package	./luci-app-shortcutmenu	luci-app-shortcutmenu	imported	not-build-tested
@@ -559,6 +562,7 @@ kenzok8__small-package	./luci-app-subconverter	luci-app-subconverter	imported	no
 kenzok8__small-package	./luci-app-sunpanel	luci-app-sunpanel	imported	not-build-tested
 kenzok8__small-package	./luci-app-supervisord	luci-app-supervisord	imported	not-build-tested
 kenzok8__small-package	./luci-app-suselogin	luci-app-suselogin	imported	not-build-tested
+kenzok8__small-package	./luci-app-sweetreader	luci-app-sweetreader	imported	not-build-tested
 kenzok8__small-package	./luci-app-syncdial	luci-app-syncdial	imported	not-build-tested
 kenzok8__small-package	./luci-app-syncthing	luci-app-syncthing	imported	not-build-tested
 kenzok8__small-package	./luci-app-systools	luci-app-systools	imported	not-build-tested
@@ -1143,7 +1147,7 @@ legacy-21.02	./luci-app-fileassistant	luci-app-fileassistant	duplicate	selected 
 legacy-21.02	./luci-app-filebrowser	luci-app-filebrowser	duplicate	selected kenzok8__small-package/./luci-app-filebrowser
 legacy-21.02	./luci-app-floatip	luci-app-floatip	duplicate	selected kenzok8__small-package/./luci-app-floatip
 legacy-21.02	./luci-app-fullconenat	luci-app-fullconenat	duplicate	selected kenzok8__small-package/./luci-app-fullconenat
-legacy-21.02	./luci-app-gecoosac	luci-app-gecoosac	duplicate	selected kenzok8__small-package/./luci-app-gecoosac
+legacy-21.02	./luci-app-gecoosac	luci-app-gecoosac	imported	legacy-fallback-needs-porting-review
 legacy-21.02	./luci-app-go-aliyundrive-webdav	luci-app-go-aliyundrive-webdav	duplicate	selected kenzok8__small-package/./luci-app-go-aliyundrive-webdav
 legacy-21.02	./luci-app-godproxy	luci-app-godproxy	duplicate	selected project-lede__luci-app-godproxy/.
 legacy-21.02	./luci-app-gogs	luci-app-gogs	duplicate	selected kenzok8__small-package/./luci-app-gogs
