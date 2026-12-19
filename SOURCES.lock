@@ -88,7 +88,7 @@ sensec__luci-app-udp2raw	https://github.com/sensec/luci-app-udp2raw.git	master	0
 LGA1150__openwrt-sysuh3c	https://github.com/LGA1150/openwrt-sysuh3c.git	master	7413adfec0f152eccd1c56706081909aa3786cb9
 gdck__luci-app-cupsd	https://github.com/gdck/luci-app-cupsd.git	main	9681dba7285f1d3df6dc891cd0d6b666e1101841
 4IceG__luci-app-socat	https://github.com/4IceG/luci-app-socat.git	main	8dd6c624bd9e85a914898d6d60721304cda55104
-muink__luci-app-natmapt	https://github.com/muink/luci-app-natmapt.git	master	67962116a234e6f712a710cadbbe6ca6ca69b878
+muink__luci-app-natmapt	https://github.com/muink/luci-app-natmapt.git	master	6f2364b8f5214d50ad6cd8b9fef0b9c2f5d6aadb
 muink__openwrt-stuntman	https://github.com/muink/openwrt-stuntman.git	master	f915c1e45e8ab088abd479d60d0172f176485a38
 muink__openwrt-natmapt	https://github.com/muink/openwrt-natmapt.git	master	fe400b02fa6775b2ed36449659e968eaa46ffa37
 4IceG__luci-app-modeminfo	https://github.com/4IceG/luci-app-modeminfo.git	master	cf80a0c876db67bbd0d19b54fa7f4b197d989fcd
