@@ -444,6 +444,7 @@ kenzok8__small-package	./luci-app-homeproxy	luci-app-homeproxy	duplicate	selecte
 kenzok8__small-package	./luci-app-homeredirect	luci-app-homeredirect	imported	not-build-tested
 kenzok8__small-package	./luci-app-honk	luci-app-honk	imported	not-build-tested
 kenzok8__small-package	./luci-app-htreader	luci-app-htreader	imported	not-build-tested
+kenzok8__small-package	./luci-app-iconhub	luci-app-iconhub	imported	not-build-tested
 kenzok8__small-package	./luci-app-ikoolproxy	luci-app-ikoolproxy	duplicate	recipe luci-app-ikoolproxy selected project-lede__luci-app-godproxy/.
 kenzok8__small-package	./luci-app-immich	luci-app-immich	imported	not-build-tested
 kenzok8__small-package	./luci-app-internet-detector/internet-detector-mod-email	internet-detector-mod-email	duplicate	selected gSpotx2f__luci-app-internet-detector/./internet-detector-mod-email
@@ -527,6 +528,7 @@ kenzok8__small-package	./luci-app-passwall2	luci-app-passwall2	imported	not-buil
 kenzok8__small-package	./luci-app-penpot	luci-app-penpot	imported	not-build-tested
 kenzok8__small-package	./luci-app-photoprism	luci-app-photoprism	imported	not-build-tested
 kenzok8__small-package	./luci-app-plex	luci-app-plex	imported	not-build-tested
+kenzok8__small-package	./luci-app-portalbitrate	luci-app-portalbitrate	imported	not-build-tested
 kenzok8__small-package	./luci-app-poweroff	luci-app-poweroff	duplicate	selected esirplayground__luci-app-poweroff/.
 kenzok8__small-package	./luci-app-poweroffdevice/luci-app-poweroffdevice	luci-app-poweroffdevice	duplicate	selected sirpdboy__luci-app-poweroffdevice/./luci-app-poweroffdevice
 kenzok8__small-package	./luci-app-pppoe-relay	luci-app-pppoe-relay	imported	not-build-tested
@@ -732,6 +734,7 @@ kenzok8__small-package	./other/mt/wifi-l1profile	wifi-l1profile	imported	not-bui
 kenzok8__small-package	./pdnsd-alt	pdnsd-alt	imported	not-build-tested
 kenzok8__small-package	./pgyvpn	pgyvpn	imported	not-build-tested
 kenzok8__small-package	./phtunnel	phtunnel	imported	not-build-tested
+kenzok8__small-package	./portalbitrate	portalbitrate	imported	not-build-tested
 kenzok8__small-package	./ppp	ppp	excluded	base-system/original exclusion
 kenzok8__small-package	./qbittorrent	qbittorrent	duplicate	selected sbwml__luci-app-qbittorrent/./qbittorrent
 kenzok8__small-package	./qt6base	qt6base	duplicate	selected sbwml__luci-app-qbittorrent/./qt6base
