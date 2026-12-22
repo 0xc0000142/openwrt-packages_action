@@ -109,7 +109,7 @@ muink__luci-app-pcap-dnsproxy	https://github.com/muink/luci-app-pcap-dnsproxy.gi
 sbwml__luci-app-qbittorrent	https://github.com/sbwml/luci-app-qbittorrent.git	4.4.5	f0084f5b19ceb7a716d73fe5b8e5b0050f6c4ddd
 muink__luci-app-tinyfilemanager	https://github.com/muink/luci-app-tinyfilemanager.git	master	899bbbeefe7169da5ac18228158c0ed0219d7259
 muink__luci-app-tn-netports	https://github.com/muink/luci-app-tn-netports.git	master	47097a41fd075d1188b2be2042610168a0a3cd97
-yichya__luci-app-xray	https://github.com/yichya/luci-app-xray.git	master	4d5a6fd7fc4d2fbbcd7f70f1319da06b91ec1d56
+yichya__luci-app-xray	https://github.com/yichya/luci-app-xray.git	master	5f943719973aadccae7f8dfcf72854eed3a257ac
 muink__openwrt-alwaysonline	https://github.com/muink/openwrt-alwaysonline.git	master	11b2420e89f62a048acc4375a447c1ee3fbb9585
 muink__openwrt-einat-ebpf	https://github.com/muink/openwrt-einat-ebpf.git	master	2a5414602063e253ed4c36d3ba054f2c786d2248
 muink__openwrt-chinadns-ng	https://github.com/muink/openwrt-chinadns-ng.git	master	7ca63c2e761f7e888bd639bd0f97ba0942edd261
