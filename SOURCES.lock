@@ -1,6 +1,6 @@
 source	url	ref	commit
-kenzok8__small-package	https://github.com/kenzok8/small-package.git	main	0a739c941a90549bbfd0dc295a49b89437796ff2
-fw876__helloworld	https://github.com/fw876/helloworld.git	dev	32847d941487b482b1a540d1a57a51e9b2ac94e4
+kenzok8__small-package	https://github.com/kenzok8/small-package.git	main	986455fde1e2c6923de1387bf3952046a350a154
+fw876__helloworld	https://github.com/fw876/helloworld.git	dev	303aa92c42d0f3cfd7e1dece0e3d1a960e7b4629
 immortalwrt__packages-25.12	https://github.com/immortalwrt/packages.git	openwrt-25.12	8d87bed9f6714dfdafe807aedf63f0a35e36b8cc
 openwrt__packages	https://github.com/openwrt/packages.git	openwrt-25.12	3f99037d1a0bccb30adcf0e134bacd91b73c8f0d
 x-wrt__com.x-wrt	https://github.com/x-wrt/com.x-wrt.git	master	fd617ec59bc1e4ce2d39666bf8f47b2fab1793f8
@@ -9,7 +9,7 @@ immortalwrt__core-25.12	https://github.com/immortalwrt/immortalwrt.git	openwrt-2
 4IceG__luci-app-mini-diskmanager	https://github.com/4IceG/luci-app-mini-diskmanager.git	main	4b2b7332896063ef888f34da2187c3cc6f366037
 jerrykuku__luci-theme-argon	https://github.com/jerrykuku/luci-theme-argon.git	master	1573ce14868617ae678427ebf08f9d6a3c231bc3
 vernesong__OpenClash	https://github.com/vernesong/OpenClash.git	master	e553e82e01c697aefbe1555261a503f425e00ccd
-Openwrt-Passwall__openwrt-passwall	https://github.com/Openwrt-Passwall/openwrt-passwall.git	main	ed2cd8f461e1b120384430ebd9b7d6f10979b5fc
+Openwrt-Passwall__openwrt-passwall	https://github.com/Openwrt-Passwall/openwrt-passwall.git	main	1a3ce4c003cbd1d1aa4234e98e22d79beb8cab09
 Openwrt-Passwall__openwrt-passwall-packages	https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git	main	c64fa3fe4454989e709855d18fd2a4392351fdf5
 sbwml__luci-app-mosdns	https://github.com/sbwml/luci-app-mosdns.git	v5	a8a6caffe04167dbb17407a63463eb4ce7243873
 sbwml__luci-app-openlist2	https://github.com/sbwml/luci-app-openlist2.git	main	33b3a5d8d517984cabf6c5c4cda27062b3a04a19
