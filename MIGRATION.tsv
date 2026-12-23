@@ -527,6 +527,7 @@ kenzok8__small-package	./luci-app-passwall	luci-app-passwall	duplicate	selected 
 kenzok8__small-package	./luci-app-passwall2	luci-app-passwall2	imported	not-build-tested
 kenzok8__small-package	./luci-app-penpot	luci-app-penpot	imported	not-build-tested
 kenzok8__small-package	./luci-app-photoprism	luci-app-photoprism	imported	not-build-tested
+kenzok8__small-package	./luci-app-picoclaw-ng	luci-app-picoclaw-ng	imported	not-build-tested
 kenzok8__small-package	./luci-app-plex	luci-app-plex	imported	not-build-tested
 kenzok8__small-package	./luci-app-portalbitrate	luci-app-portalbitrate	imported	not-build-tested
 kenzok8__small-package	./luci-app-poweroff	luci-app-poweroff	duplicate	selected esirplayground__luci-app-poweroff/.
@@ -546,7 +547,6 @@ kenzok8__small-package	./luci-app-routelink	luci-app-routelink	imported	not-buil
 kenzok8__small-package	./luci-app-routerdog	luci-app-routerdog	imported	not-build-tested
 kenzok8__small-package	./luci-app-rtbwmon	luci-app-rtbwmon	imported	not-build-tested
 kenzok8__small-package	./luci-app-runmynas	luci-app-runmynas	imported	not-build-tested
-kenzok8__small-package	./luci-app-runtime-installer	luci-app-runtime-installer	imported	not-build-tested
 kenzok8__small-package	./luci-app-shadowrt	luci-app-shadowrt	imported	not-build-tested
 kenzok8__small-package	./luci-app-shanligong	luci-app-shanligong	imported	not-build-tested
 kenzok8__small-package	./luci-app-shortcutmenu	luci-app-shortcutmenu	imported	not-build-tested
@@ -739,6 +739,7 @@ kenzok8__small-package	./ppp	ppp	excluded	base-system/original exclusion
 kenzok8__small-package	./qbittorrent	qbittorrent	duplicate	selected sbwml__luci-app-qbittorrent/./qbittorrent
 kenzok8__small-package	./qt6base	qt6base	duplicate	selected sbwml__luci-app-qbittorrent/./qt6base
 kenzok8__small-package	./qt6tools	qt6tools	duplicate	selected sbwml__luci-app-qbittorrent/./qt6tools
+kenzok8__small-package	./quarkopen	quarkopen	imported	not-build-tested
 kenzok8__small-package	./quickjspp	quickjspp	imported	not-build-tested
 kenzok8__small-package	./quickstart-netpolicy	quickstart-netpolicy	imported	not-build-tested
 kenzok8__small-package	./quickstart	quickstart	imported	not-build-tested
