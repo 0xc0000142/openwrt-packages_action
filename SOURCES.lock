@@ -51,7 +51,7 @@ tty228__luci-app-wechatpush	https://github.com/tty228/luci-app-wechatpush.git	ma
 sbwml__luci-app-alist	https://github.com/sbwml/luci-app-alist.git	main	0101e8e5ef220ad6ab6b480d6fba6cca013a7e46
 sbwml__luci-app-mosdns	https://github.com/sbwml/luci-app-mosdns.git	openwrt-21.02	3154c763082c9e45c4de5fda2670e616a28345e4
 mingxiaoyu__luci-app-cloudflarespeedtest	https://github.com/mingxiaoyu/luci-app-cloudflarespeedtest.git	main	4229177d5349dda8703271e08816b6b46130630a
-ophub__luci-app-amlogic	https://github.com/ophub/luci-app-amlogic.git	main	006da042e401d381f793f48c4db0fbf3db7106ab
+ophub__luci-app-amlogic	https://github.com/ophub/luci-app-amlogic.git	main	27eb5fe501e1607b7725aa6ffe38fb9597a92b1f
 kuoruan__openwrt-frp	https://github.com/kuoruan/openwrt-frp.git	master	8503943074fb6ae4a06f5cacdb07b577555b0565
 kuoruan__openwrt-v2ray	https://github.com/kuoruan/openwrt-v2ray.git	master	e940482312b927ae2a70341ef7b6553c7cbd3af2
 4IceG__luci-app-3ginfo-lite	https://github.com/4IceG/luci-app-3ginfo-lite.git	main	060026c1c7f25876e930638ab82f4e8fa85112f4
@@ -89,7 +89,7 @@ LGA1150__openwrt-sysuh3c	https://github.com/LGA1150/openwrt-sysuh3c.git	master	7
 gdck__luci-app-cupsd	https://github.com/gdck/luci-app-cupsd.git	main	9681dba7285f1d3df6dc891cd0d6b666e1101841
 4IceG__luci-app-socat	https://github.com/4IceG/luci-app-socat.git	main	8dd6c624bd9e85a914898d6d60721304cda55104
 muink__luci-app-natmapt	https://github.com/muink/luci-app-natmapt.git	master	d2eff813446dc4602f9732522c318eeee0d92143
-muink__openwrt-stuntman	https://github.com/muink/openwrt-stuntman.git	master	f915c1e45e8ab088abd479d60d0172f176485a38
+muink__openwrt-stuntman	https://github.com/muink/openwrt-stuntman.git	master	999d6579c2f1f1446488ab3730a03b24f8274794
 muink__openwrt-natmapt	https://github.com/muink/openwrt-natmapt.git	master	fe400b02fa6775b2ed36449659e968eaa46ffa37
 4IceG__luci-app-modeminfo	https://github.com/4IceG/luci-app-modeminfo.git	master	cf80a0c876db67bbd0d19b54fa7f4b197d989fcd
 immortalwrt__packages-21.02	https://github.com/immortalwrt/packages.git	openwrt-21.02	e09f3c7d1903cfe7f523e209ab3ec778013ba309
