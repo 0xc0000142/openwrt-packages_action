@@ -97,7 +97,7 @@ firkerword__openwrt-wrtbwmon	https://github.com/firkerword/openwrt-wrtbwmon.git	
 muink__luci-app-alwaysonline	https://github.com/muink/luci-app-alwaysonline.git	master	b603f4315ce3fa7ffcaf4650a3c38cc30317d92c
 muink__luci-app-change-mac	https://github.com/muink/luci-app-change-mac.git	master	f2bfd94c0c1208c2496f3ebc229cd6ae363e6d4e
 muink__luci-app-dnsproxy	https://github.com/muink/luci-app-dnsproxy.git	master	c43835f80def71babb139cfd6665f2f238ca8174
-muink__luci-app-einat	https://github.com/muink/luci-app-einat.git	master	50276a2993d3d13e223be8e991013bbb655a8e6c
+muink__luci-app-einat	https://github.com/muink/luci-app-einat.git	master	6394ff10f5813aa0b27da2dd053bd743c2490d0e
 gSpotx2f__luci-app-interfaces-statistics	https://github.com/gSpotx2f/luci-app-interfaces-statistics.git	master	7b58ccd2659672fc57632477237cc9e9bf15d603
 gSpotx2f__luci-app-internet-detector	https://github.com/gSpotx2f/luci-app-internet-detector.git	19.07	1f6a0fa1cca301fa82be5cdc4c124f28494f0dc6
 animegasan__luci-app-ipinfo	https://github.com/animegasan/luci-app-ipinfo.git	master	fb9948abe3bfe658c8c47d759b3b8ae87bb1d5d1
@@ -111,7 +111,7 @@ muink__luci-app-tinyfilemanager	https://github.com/muink/luci-app-tinyfilemanage
 muink__luci-app-tn-netports	https://github.com/muink/luci-app-tn-netports.git	master	47097a41fd075d1188b2be2042610168a0a3cd97
 yichya__luci-app-xray	https://github.com/yichya/luci-app-xray.git	master	5f943719973aadccae7f8dfcf72854eed3a257ac
 muink__openwrt-alwaysonline	https://github.com/muink/openwrt-alwaysonline.git	master	11b2420e89f62a048acc4375a447c1ee3fbb9585
-muink__openwrt-einat-ebpf	https://github.com/muink/openwrt-einat-ebpf.git	master	2a5414602063e253ed4c36d3ba054f2c786d2248
+muink__openwrt-einat-ebpf	https://github.com/muink/openwrt-einat-ebpf.git	master	836afe30a11a977dd32931d8fe9be295f038d089
 muink__openwrt-chinadns-ng	https://github.com/muink/openwrt-chinadns-ng.git	master	7ca63c2e761f7e888bd639bd0f97ba0942edd261
 muink__openwrt-go-stun	https://github.com/muink/openwrt-go-stun.git	master	d8e9566428eb38320bbc6d99366e164134a66997
 muink__openwrt-Natter	https://github.com/muink/openwrt-Natter.git	master	d99b55ea6505900daab6e29c17e826ac4b5a6823
