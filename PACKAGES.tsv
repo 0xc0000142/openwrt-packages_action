@@ -223,6 +223,7 @@ baidudrive	kenzok8__small-package	./baidudrive	not-build-tested
 baidusdk	kenzok8__small-package	./baidusdk	not-build-tested
 brook	kenzok8__small-package	./brook	not-build-tested
 btop	kenzok8__small-package	./btop	not-build-tested
+bubblewrap	kenzok8__small-package	./bubblewrap	not-build-tested
 cdnspeedtest	kenzok8__small-package	./cdnspeedtest	not-build-tested
 cgroupfs-mount	kenzok8__small-package	./cgroupfs-mount	not-build-tested
 changeguard	kenzok8__small-package	./changeguard	not-build-tested
@@ -502,6 +503,7 @@ luci-theme-tomato	kenzok8__small-package	./luci-theme-tomato	not-build-tested
 luci-theme-vantage	kenzok8__small-package	./luci-theme-vantage	not-build-tested
 luci-themedog	kenzok8__small-package	./luci-themedog	not-build-tested
 lucky	kenzok8__small-package	./lucky	not-build-tested
+magpie	kenzok8__small-package	./magpie	not-build-tested
 maofan-data	kenzok8__small-package	./maofan-data	not-build-tested
 maofan-stun	kenzok8__small-package	./maofan-stun	not-build-tested
 mhz	kenzok8__small-package	./mhz	not-build-tested

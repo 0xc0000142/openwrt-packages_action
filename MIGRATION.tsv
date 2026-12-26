@@ -263,6 +263,7 @@ kenzok8__small-package	./baidusdk	baidusdk	imported	not-build-tested
 kenzok8__small-package	./base-files	base-files	excluded	base-system/original exclusion
 kenzok8__small-package	./brook	brook	imported	not-build-tested
 kenzok8__small-package	./btop	btop	imported	not-build-tested
+kenzok8__small-package	./bubblewrap	bubblewrap	imported	not-build-tested
 kenzok8__small-package	./cdnspeedtest	cdnspeedtest	imported	not-build-tested
 kenzok8__small-package	./cgroupfs-mount	cgroupfs-mount	imported	not-build-tested
 kenzok8__small-package	./changeguard	changeguard	imported	not-build-tested
@@ -651,6 +652,7 @@ kenzok8__small-package	./luci-theme-tomato	luci-theme-tomato	imported	not-build-
 kenzok8__small-package	./luci-theme-vantage	luci-theme-vantage	imported	not-build-tested
 kenzok8__small-package	./luci-themedog	luci-themedog	imported	not-build-tested
 kenzok8__small-package	./lucky	lucky	imported	not-build-tested
+kenzok8__small-package	./magpie	magpie	imported	not-build-tested
 kenzok8__small-package	./maofan-data	maofan-data	imported	not-build-tested
 kenzok8__small-package	./maofan-stun	maofan-stun	imported	not-build-tested
 kenzok8__small-package	./mentohust/luci-app-mentohust	luci-app-mentohust	duplicate	selected BoringCat__luci-app-mentohust/.
