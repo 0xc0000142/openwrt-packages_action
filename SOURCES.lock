@@ -35,7 +35,7 @@ shanglanxin__luci-app-homebridge	https://github.com/shanglanxin/luci-app-homebri
 jerrykuku__luci-app-ttnode	https://github.com/jerrykuku/luci-app-ttnode.git	master	02d5faff3a69e6c2cae66275666a37bb1163571b
 sirpdboy__luci-app-autotimeset	https://github.com/sirpdboy/luci-app-autotimeset.git	main	babd67a496a592ad9bd625fbc08db804cff45ab9
 sirpdboy__luci-app-poweroffdevice	https://github.com/sirpdboy/luci-app-poweroffdevice.git	master	8f53359c3234c7c398b846b5425f9b0b017c03ec
-sirpdboy__luci-theme-kucat	https://github.com/sirpdboy/luci-theme-kucat.git	master	1c8e7f7c1052552f4fac09d60e5adc07ed33bfa3
+sirpdboy__luci-theme-kucat	https://github.com/sirpdboy/luci-theme-kucat.git	master	b9dd88fc02610ba6c38a7af82bcb9e684c4dd27c
 sirpdboy__luci-app-advancedplus	https://github.com/sirpdboy/luci-app-advancedplus.git	main	aba81aa40e0f9aa1f1c5a69ee66a7a943a5f6384
 sirpdboy__luci-app-wizard	https://github.com/sirpdboy/luci-app-wizard.git	main	7867a28e711269889ca1c999a0ce844c3adb45a0
 sirpdboy__luci-app-partexp	https://github.com/sirpdboy/luci-app-partexp.git	main	ef79d6b8c7f1e4d476be55dabb4c34d5b7f334c5
