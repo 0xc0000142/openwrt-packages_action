@@ -316,6 +316,7 @@ kenzok8__small-package	./headscale	headscale	imported	not-build-tested
 kenzok8__small-package	./homeredirect	homeredirect	imported	not-build-tested
 kenzok8__small-package	./honk	honk	imported	not-build-tested
 kenzok8__small-package	./hysteria	hysteria	duplicate	selected Openwrt-Passwall__openwrt-passwall-packages/./hysteria
+kenzok8__small-package	./ikev2-manager-core	ikev2-manager-core	imported	not-build-tested
 kenzok8__small-package	./ipt2socks	ipt2socks	duplicate	selected Openwrt-Passwall__openwrt-passwall-packages/./ipt2socks
 kenzok8__small-package	./iptvhelper	iptvhelper	duplicate	selected riverscn__openwrt-iptvhelper/./iptvhelper
 kenzok8__small-package	./istoreenhance	istoreenhance	imported	not-build-tested
@@ -446,6 +447,7 @@ kenzok8__small-package	./luci-app-homeredirect	luci-app-homeredirect	imported	no
 kenzok8__small-package	./luci-app-honk	luci-app-honk	imported	not-build-tested
 kenzok8__small-package	./luci-app-htreader	luci-app-htreader	imported	not-build-tested
 kenzok8__small-package	./luci-app-iconhub	luci-app-iconhub	imported	not-build-tested
+kenzok8__small-package	./luci-app-ikev2-manager	luci-app-ikev2-manager	imported	not-build-tested
 kenzok8__small-package	./luci-app-ikoolproxy	luci-app-ikoolproxy	duplicate	recipe luci-app-ikoolproxy selected project-lede__luci-app-godproxy/.
 kenzok8__small-package	./luci-app-immich	luci-app-immich	imported	not-build-tested
 kenzok8__small-package	./luci-app-internet-detector/internet-detector-mod-email	internet-detector-mod-email	duplicate	selected gSpotx2f__luci-app-internet-detector/./internet-detector-mod-email
@@ -912,11 +914,13 @@ fw876__helloworld	./hysteria	hysteria	duplicate	selected Openwrt-Passwall__openw
 fw876__helloworld	./ipt2socks-rs	ipt2socks-rs	imported	not-build-tested
 fw876__helloworld	./ipt2socks	ipt2socks	duplicate	selected Openwrt-Passwall__openwrt-passwall-packages/./ipt2socks
 fw876__helloworld	./lua-neturl	lua-neturl	duplicate	selected kenzok8__small-package/./lua-neturl
+fw876__helloworld	./luci-app-netbird	luci-app-netbird	imported	not-build-tested
 fw876__helloworld	./luci-app-ssr-plus	luci-app-ssr-plus	duplicate	selected kenzok8__small-package/./luci-app-ssr-plus
 fw876__helloworld	./microsocks	microsocks	duplicate	selected Openwrt-Passwall__openwrt-passwall-packages/./microsocks
 fw876__helloworld	./mihomo	mihomo	duplicate	selected kenzok8__small-package/./mihomo
 fw876__helloworld	./mosdns	mosdns	duplicate	selected sbwml__luci-app-mosdns/./mosdns
 fw876__helloworld	./naiveproxy	naiveproxy	duplicate	selected Openwrt-Passwall__openwrt-passwall-packages/./naiveproxy
+fw876__helloworld	./netbird	netbird	imported	not-build-tested
 fw876__helloworld	./redsocks2	redsocks2	duplicate	selected kenzok8__small-package/./redsocks2
 fw876__helloworld	./shadow-tls	shadow-tls	duplicate	selected Openwrt-Passwall__openwrt-passwall-packages/./shadow-tls
 fw876__helloworld	./shadowsocks-libev	shadowsocks-libev	duplicate	selected fw876__helloworld/shadowsocks-libev

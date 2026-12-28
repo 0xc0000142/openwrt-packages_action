@@ -261,6 +261,7 @@ haproxy	kenzok8__small-package	./haproxy	not-build-tested
 headscale	kenzok8__small-package	./headscale	not-build-tested
 homeredirect	kenzok8__small-package	./homeredirect	not-build-tested
 honk	kenzok8__small-package	./honk	not-build-tested
+ikev2-manager-core	kenzok8__small-package	./ikev2-manager-core	not-build-tested
 istoreenhance	kenzok8__small-package	./istoreenhance	not-build-tested
 jpcre2	kenzok8__small-package	./jpcre2	not-build-tested
 kai-agent	kenzok8__small-package	./kai-agent	not-build-tested
@@ -355,6 +356,7 @@ luci-app-homeredirect	kenzok8__small-package	./luci-app-homeredirect	not-build-t
 luci-app-honk	kenzok8__small-package	./luci-app-honk	not-build-tested
 luci-app-htreader	kenzok8__small-package	./luci-app-htreader	not-build-tested
 luci-app-iconhub	kenzok8__small-package	./luci-app-iconhub	not-build-tested
+luci-app-ikev2-manager	kenzok8__small-package	./luci-app-ikev2-manager	not-build-tested
 luci-app-immich	kenzok8__small-package	./luci-app-immich	not-build-tested
 luci-app-iperf3-server	kenzok8__small-package	./luci-app-iperf3-server	not-build-tested
 luci-app-ipsec-server	kenzok8__small-package	./luci-app-ipsec-server	not-build-tested
@@ -624,6 +626,8 @@ telemetry	obsy__packages	./telemetry	not-build-tested
 tplinkmodem-helper	obsy__packages	./tplinkmodem-helper	not-build-tested
 ugps-helper	obsy__packages	./ugps-helper	not-build-tested
 ipt2socks-rs	fw876__helloworld	./ipt2socks-rs	not-build-tested
+luci-app-netbird	fw876__helloworld	./luci-app-netbird	not-build-tested
+netbird	fw876__helloworld	./netbird	not-build-tested
 luci-app-gpsysupgrade	kiddin9__my-packages	./luci-app-gpsysupgrade	not-build-tested
 luci-lighttpd	kiddin9__my-packages	./luci-lighttpd	not-build-tested
 my-default-settings	kiddin9__my-packages	./my-default-settings	not-build-tested
