@@ -55,8 +55,8 @@ ophub__luci-app-amlogic	https://github.com/ophub/luci-app-amlogic.git	main	27eb5
 kuoruan__openwrt-frp	https://github.com/kuoruan/openwrt-frp.git	master	8503943074fb6ae4a06f5cacdb07b577555b0565
 kuoruan__openwrt-v2ray	https://github.com/kuoruan/openwrt-v2ray.git	master	e940482312b927ae2a70341ef7b6553c7cbd3af2
 4IceG__luci-app-3ginfo-lite	https://github.com/4IceG/luci-app-3ginfo-lite.git	main	060026c1c7f25876e930638ab82f4e8fa85112f4
-4IceG__luci-app-sms-tool-js	https://github.com/4IceG/luci-app-sms-tool-js.git	main	a05daae5d4c5d91205bbdb6aa1930145d98e4481
-4IceG__luci-app-modemband	https://github.com/4IceG/luci-app-modemband.git	main	9d2477269726be7b40f4b9f526f1ca25c6b748ff
+4IceG__luci-app-sms-tool-js	https://github.com/4IceG/luci-app-sms-tool-js.git	main	e99bfb03171cfe8046f328f06a7dd475ab94fee0
+4IceG__luci-app-modemband	https://github.com/4IceG/luci-app-modemband.git	main	128a161ad6f222fdefe787270bb2564de2c07433
 liudf0716__luci-app-xfrpc	https://github.com/liudf0716/luci-app-xfrpc.git	main	94738bedf313a53dc251d05408d70d28d6f859c2
 liudf0716__luci-app-apfree-wifidog	https://github.com/liudf0716/luci-app-apfree-wifidog.git	main	ce8745a8a66a839a0661ef849a1de46e6ec8a99b
 fonlan__luci-app-poddns	https://github.com/fonlan/luci-app-poddns.git	main	fef45c26df0e4f7b5da7d2a5411343d5033d8b56
@@ -97,7 +97,7 @@ firkerword__openwrt-wrtbwmon	https://github.com/firkerword/openwrt-wrtbwmon.git	
 muink__luci-app-alwaysonline	https://github.com/muink/luci-app-alwaysonline.git	master	b603f4315ce3fa7ffcaf4650a3c38cc30317d92c
 muink__luci-app-change-mac	https://github.com/muink/luci-app-change-mac.git	master	f2bfd94c0c1208c2496f3ebc229cd6ae363e6d4e
 muink__luci-app-dnsproxy	https://github.com/muink/luci-app-dnsproxy.git	master	c43835f80def71babb139cfd6665f2f238ca8174
-muink__luci-app-einat	https://github.com/muink/luci-app-einat.git	master	052aac7e231cb3fa77236db9042f9bb61d48a8a8
+muink__luci-app-einat	https://github.com/muink/luci-app-einat.git	master	c2c8904f67dfcae493bda7ef94020b278aebe90c
 gSpotx2f__luci-app-interfaces-statistics	https://github.com/gSpotx2f/luci-app-interfaces-statistics.git	master	7b58ccd2659672fc57632477237cc9e9bf15d603
 gSpotx2f__luci-app-internet-detector	https://github.com/gSpotx2f/luci-app-internet-detector.git	19.07	1f6a0fa1cca301fa82be5cdc4c124f28494f0dc6
 animegasan__luci-app-ipinfo	https://github.com/animegasan/luci-app-ipinfo.git	master	fb9948abe3bfe658c8c47d759b3b8ae87bb1d5d1
