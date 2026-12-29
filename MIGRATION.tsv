@@ -656,6 +656,7 @@ kenzok8__small-package	./luci-themedog	luci-themedog	imported	not-build-tested
 kenzok8__small-package	./lucky	lucky	imported	not-build-tested
 kenzok8__small-package	./magpie	magpie	imported	not-build-tested
 kenzok8__small-package	./maofan-data	maofan-data	imported	not-build-tested
+kenzok8__small-package	./maofan-screen	maofan-screen	imported	not-build-tested
 kenzok8__small-package	./maofan-stun	maofan-stun	imported	not-build-tested
 kenzok8__small-package	./mentohust/luci-app-mentohust	luci-app-mentohust	duplicate	selected BoringCat__luci-app-mentohust/.
 kenzok8__small-package	./mentohust/mentohust	mentohust	duplicate	recipe mentohust selected KyleRicardo__MentoHUST-OpenWrt-ipk/.
