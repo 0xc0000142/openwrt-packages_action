@@ -96,7 +96,7 @@ immortalwrt__packages-21.02	https://github.com/immortalwrt/packages.git	openwrt-
 firkerword__openwrt-wrtbwmon	https://github.com/firkerword/openwrt-wrtbwmon.git	main	ea61715fa8ab92c91d323b491b63d24f3d026a2f
 muink__luci-app-alwaysonline	https://github.com/muink/luci-app-alwaysonline.git	master	b603f4315ce3fa7ffcaf4650a3c38cc30317d92c
 muink__luci-app-change-mac	https://github.com/muink/luci-app-change-mac.git	master	f2bfd94c0c1208c2496f3ebc229cd6ae363e6d4e
-muink__luci-app-dnsproxy	https://github.com/muink/luci-app-dnsproxy.git	master	c43835f80def71babb139cfd6665f2f238ca8174
+muink__luci-app-dnsproxy	https://github.com/muink/luci-app-dnsproxy.git	master	502091057a440cb3e6aae6ee617b95ea2e4ce348
 muink__luci-app-einat	https://github.com/muink/luci-app-einat.git	master	c2c8904f67dfcae493bda7ef94020b278aebe90c
 gSpotx2f__luci-app-interfaces-statistics	https://github.com/gSpotx2f/luci-app-interfaces-statistics.git	master	7b58ccd2659672fc57632477237cc9e9bf15d603
 gSpotx2f__luci-app-internet-detector	https://github.com/gSpotx2f/luci-app-internet-detector.git	19.07	1f6a0fa1cca301fa82be5cdc4c124f28494f0dc6
