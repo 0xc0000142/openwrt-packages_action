@@ -9,8 +9,8 @@ immortalwrt__core-25.12	https://github.com/immortalwrt/immortalwrt.git	openwrt-2
 4IceG__luci-app-mini-diskmanager	https://github.com/4IceG/luci-app-mini-diskmanager.git	main	4b2b7332896063ef888f34da2187c3cc6f366037
 jerrykuku__luci-theme-argon	https://github.com/jerrykuku/luci-theme-argon.git	master	2480bac3c54b6dddcbef463b7bb106230deac9ae
 vernesong__OpenClash	https://github.com/vernesong/OpenClash.git	master	e553e82e01c697aefbe1555261a503f425e00ccd
-Openwrt-Passwall__openwrt-passwall	https://github.com/Openwrt-Passwall/openwrt-passwall.git	main	8f8d06e5ed36983d86168ac5e6ed4c0102627dc7
-Openwrt-Passwall__openwrt-passwall-packages	https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git	main	dbfcde844f84613eb6af24fbc4d59623bb5cbd6b
+Openwrt-Passwall__openwrt-passwall	https://github.com/Openwrt-Passwall/openwrt-passwall.git	main	a1ae1524afc06848822135c5fbd0f4f1e35fc648
+Openwrt-Passwall__openwrt-passwall-packages	https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git	main	35e418bcc0875320d35309485d1bd7fbb5ac8317
 sbwml__luci-app-mosdns	https://github.com/sbwml/luci-app-mosdns.git	v5	a8a6caffe04167dbb17407a63463eb4ce7243873
 sbwml__luci-app-openlist2	https://github.com/sbwml/luci-app-openlist2.git	main	33b3a5d8d517984cabf6c5c4cda27062b3a04a19
 immortalwrt__luci	https://github.com/immortalwrt/luci.git	openwrt-25.12	5dac2a419ba34bf1c300a7aa54e0afc09489515d
