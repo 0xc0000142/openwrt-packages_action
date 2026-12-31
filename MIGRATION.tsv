@@ -647,6 +647,7 @@ kenzok8__small-package	./luci-theme-ifit	luci-theme-ifit	imported	not-build-test
 kenzok8__small-package	./luci-theme-inas	luci-theme-inas	imported	not-build-tested
 kenzok8__small-package	./luci-theme-istorenas	luci-theme-istorenas	imported	not-build-tested
 kenzok8__small-package	./luci-theme-liquid	luci-theme-liquid	imported	not-build-tested
+kenzok8__small-package	./luci-theme-lxinwrt	luci-theme-lxinwrt	imported	not-build-tested
 kenzok8__small-package	./luci-theme-maofan	luci-theme-maofan	imported	not-build-tested
 kenzok8__small-package	./luci-theme-material3	luci-theme-material3	imported	not-build-tested
 kenzok8__small-package	./luci-theme-opentopd	luci-theme-opentopd	duplicate	selected sirpdboy__luci-theme-opentopd/.
