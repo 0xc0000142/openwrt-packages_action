@@ -9,7 +9,7 @@ immortalwrt__core-25.12	https://github.com/immortalwrt/immortalwrt.git	openwrt-2
 4IceG__luci-app-mini-diskmanager	https://github.com/4IceG/luci-app-mini-diskmanager.git	main	4b2b7332896063ef888f34da2187c3cc6f366037
 jerrykuku__luci-theme-argon	https://github.com/jerrykuku/luci-theme-argon.git	master	2480bac3c54b6dddcbef463b7bb106230deac9ae
 vernesong__OpenClash	https://github.com/vernesong/OpenClash.git	master	e553e82e01c697aefbe1555261a503f425e00ccd
-Openwrt-Passwall__openwrt-passwall	https://github.com/Openwrt-Passwall/openwrt-passwall.git	main	b68d07151acf7ececda2e00194d337a77bdf3562
+Openwrt-Passwall__openwrt-passwall	https://github.com/Openwrt-Passwall/openwrt-passwall.git	main	314953a2491a14cd916a8665b282638ea823154c
 Openwrt-Passwall__openwrt-passwall-packages	https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git	main	e44861ad311a8674732960b05ff7c4bd25985eec
 sbwml__luci-app-mosdns	https://github.com/sbwml/luci-app-mosdns.git	v5	a8a6caffe04167dbb17407a63463eb4ce7243873
 sbwml__luci-app-openlist2	https://github.com/sbwml/luci-app-openlist2.git	main	33b3a5d8d517984cabf6c5c4cda27062b3a04a19
@@ -50,9 +50,9 @@ shanglanxin__luci-app-homebridge	https://github.com/shanglanxin/luci-app-homebri
 jerrykuku__luci-app-ttnode	https://github.com/jerrykuku/luci-app-ttnode.git	master	02d5faff3a69e6c2cae66275666a37bb1163571b
 sirpdboy__luci-app-autotimeset	https://github.com/sirpdboy/luci-app-autotimeset.git	main	babd67a496a592ad9bd625fbc08db804cff45ab9
 sirpdboy__luci-app-poweroffdevice	https://github.com/sirpdboy/luci-app-poweroffdevice.git	master	8f53359c3234c7c398b846b5425f9b0b017c03ec
-sirpdboy__luci-theme-kucat	https://github.com/sirpdboy/luci-theme-kucat.git	master	eebe3467f0042dc14376fca59c81d987357c19c4
+sirpdboy__luci-theme-kucat	https://github.com/sirpdboy/luci-theme-kucat.git	master	5dc0d981403a0d003c2cb8ce02738cbb2e928016
 sirpdboy__luci-app-advancedplus	https://github.com/sirpdboy/luci-app-advancedplus.git	main	aba81aa40e0f9aa1f1c5a69ee66a7a943a5f6384
-sirpdboy__luci-app-wizard	https://github.com/sirpdboy/luci-app-wizard.git	main	7867a28e711269889ca1c999a0ce844c3adb45a0
+sirpdboy__luci-app-wizard	https://github.com/sirpdboy/luci-app-wizard.git	main	e31492875e50057beb1a4f39a1f302fda5a6a0fb
 sirpdboy__luci-app-partexp	https://github.com/sirpdboy/luci-app-partexp.git	main	ef79d6b8c7f1e4d476be55dabb4c34d5b7f334c5
 gSpotx2f__luci-app-cpu-status	https://github.com/gSpotx2f/luci-app-cpu-status.git	master	d25a968ba844fc9050d4de312f81eb2a495113a2
 gSpotx2f__luci-app-cpu-status-mini	https://github.com/gSpotx2f/luci-app-cpu-status-mini.git	master	5da7de14c45ded1ae6a0ea2815dc0a5f85060c8d
